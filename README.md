@@ -17,10 +17,19 @@ Two photos of the same cafe, taken from slightly different positions.
 
 ![Best 150 matches](matches_150.png)
 
+## Step 2: Removing outliers with RANSAC
+
+RANSAC repeatedly samples a few matches, fits a homography and keeps the model that the most matches agree with. Matches that disagree are rejected as outliers.
+
+- 95 of the 380 matches were kept as inliers (5-pixel tolerance)
+- The diagonal wrong matches are gone. Some correct matches on the chairs and pavement were also rejected, because a homography assumes a flat scene and they sit at a different depth from the shop front.
+
+![RANSAC inliers](matches_ransac.png)
+
 ## Next
 
-- RANSAC to remove outliers
-- Estimate the camera's translation and rotation between the two frames.
+- Estimate the camera's rotation and translation with the essential matrix
+- Camera calibration
 
 ## Notes
 
