@@ -11,11 +11,11 @@ Two photos of the same cafe, taken from slightly different positions.
 
 **Best 50 matches**, mostly on the sign's high-contrast lettering:
 
-![Best 50 matches](matches_50.png)
+<img src="matches_50.png" width="600" alt="Best 50 matches">
 
 **Best 150 matches.** Some lines run diagonally. These are wrong matches (outliers), which is caused by repeated textures like the chair weave and by the change in viewpoint:
 
-![Best 150 matches](matches_150.png)
+<img src="matches_150.png" width="600" alt="Best 150 matches">
 
 ## Step 2: Removing outliers with RANSAC
 
@@ -24,7 +24,7 @@ RANSAC repeatedly samples a few matches, fits a homography and keeps the model t
 - 95 of the 380 matches were kept as inliers (5-pixel tolerance)
 - The diagonal wrong matches are gone. Some correct matches on the chairs and pavement were also rejected, because a homography assumes a flat scene and they sit at a different depth from the shop front.
 
-![RANSAC inliers](matches_ransac.png)
+<img src="matches_ransac.png" width="600" alt="RANSAC inliers">
 
 ## Next
 
